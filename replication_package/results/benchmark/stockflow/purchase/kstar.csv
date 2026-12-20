@@ -1,0 +1,3 @@
+hours,cost,cost_months,kstar,kstar_if_on_top_of_xi,note
+12.0,0.05,9.0,5.297351837158203,4.797351837158203,bisection on k to 1e-3
+13.0,0.05,9.0,4.292789459228516,3.7927894592285156,bisection on k to 1e-3

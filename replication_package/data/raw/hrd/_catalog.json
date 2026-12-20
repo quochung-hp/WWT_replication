@@ -1,0 +1,962 @@
+[
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2006,
+  "table_no": "3",
+  "title": "産業・事業所規模別平成17年度のＯＦＦ－ＪＴまたは計画的なＯＪＴの実施した事業所数の割合",
+  "stat_infid": "000002423429",
+  "path": "hrd/2006/hrd2006_e03.xls",
+  "bytes": 20992,
+  "sha256": "3aba724b83e53f1026ce5b013f7899dfc8ec58c40027c7c11e794316b6b920fc"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2006,
+  "table_no": "4",
+  "title": "産業・事業所規模別平成17年度のＯＦＦ－ＪＴ及び計画的なＯＪＴの実施した事業所数の割合",
+  "stat_infid": "000002423430",
+  "path": "hrd/2006/hrd2006_e04.xls",
+  "bytes": 23040,
+  "sha256": "fc8b5779834c281db3e2a7962e4c6f0515b55b9ec8cac9aa4b9628fcce12bb44"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2006,
+  "table_no": "5",
+  "title": "産業・事業所規模、平成17年度のＯＦＦ－ＪＴ及び計画的なＯＪＴの実施状況、今後の実施別の事業所数の割合",
+  "stat_infid": "000002423431",
+  "path": "hrd/2006/hrd2006_e05.xls",
+  "bytes": 28160,
+  "sha256": "5860377d113bbbbbcc315be8b5e4b48f3ba5f3866e7f57ca4f056c61864746a7"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2006,
+  "table_no": "6",
+  "title": "産業・事業所規模、平成17年度のＯＦＦ－ＪＴ及び計画的なＯＪＴの実施内容別事業所数の割合",
+  "stat_infid": "000002423432",
+  "path": "hrd/2006/hrd2006_e06.xls",
+  "bytes": 29696,
+  "sha256": "2ffcb2a04ea1a6ddfd332a2bd62c5d66987935c0fb42f1c6a9f5c03742026e64"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2006,
+  "table_no": "10",
+  "title": "産業・事業所規模、人材育成に関する問題点別の事業所数の割合",
+  "stat_infid": "000002423436",
+  "path": "hrd/2006/hrd2006_e10.xls",
+  "bytes": 23552,
+  "sha256": "f83cdd4454a6bb6768f98c919231d53b7cde2adb45197ce213643d17b6589ee5"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2006,
+  "table_no": "18",
+  "title": "産業・事業所規模、団塊の世代の退職等により発生する技能の継承問題の有無及び対応状況別の事業所数の割合",
+  "stat_infid": "000002423444",
+  "path": "hrd/2006/hrd2006_e18.xls",
+  "bytes": 26112,
+  "sha256": "4217bc84e7de57da59d11a210ccfcd4e9801430f51fb0eccd55175b05d542794"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2006,
+  "table_no": "19",
+  "title": "産業・事業所規模、技能の継承に対する取組状況及び取組上の問題点別の事業所数の割合",
+  "stat_infid": "000002423445",
+  "path": "hrd/2006/hrd2006_e19.xls",
+  "bytes": 30720,
+  "sha256": "2dfef2a7e24d78d58feadc7bb693698634fba0d86b2b501bab347435fb414806"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2006,
+  "table_no": "20",
+  "title": "産業・事業所規模、技能継承の取組上の問題点別の事業所数の割合",
+  "stat_infid": "000002423446",
+  "path": "hrd/2006/hrd2006_e20.xls",
+  "bytes": 23040,
+  "sha256": "a28861185d0f8980e20f7caf0f0a9ce341b2a5d1fec25101fd10c7e98af12d95"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2007,
+  "table_no": "5",
+  "title": "産業・事業所規模、ＯＦＦ－ＪＴまたは計画的なＯＪＴを実施した事業所数の割合",
+  "stat_infid": "000001310493",
+  "path": "hrd/2007/hrd2007_e05.xls",
+  "bytes": 21504,
+  "sha256": "f15f758ed9a3a9b6af001bbf34cb3782db61e88d8e49158ded23a14318717e30"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2007,
+  "table_no": "6",
+  "title": "産業・事業所規模・正社員率・労働生産性の現在及び３年前の他社との比較、ＯＦＦ－ＪＴ及び計画的なＯＪＴを実施した事業所の割合",
+  "stat_infid": "000001310494",
+  "path": "hrd/2007/hrd2007_e06.xls",
+  "bytes": 26624,
+  "sha256": "ccd4f8d76154c5a3baf1ecfcd2cff5335c15cbd80100e48824f1a6735a6c2e42"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2007,
+  "table_no": "7",
+  "title": "産業・事業所規模・正社員率・労働生産性の現在及び３年前の他社との比較、ＯＦＦ－ＪＴ及び計画的なＯＪＴの実施状況別事業所数の割合（正社員 新入社員）",
+  "stat_infid": "000001310495",
+  "path": "hrd/2007/hrd2007_e07.xls",
+  "bytes": 38912,
+  "sha256": "8fd308a1324b332d0dee4c01a64e9b8d5c62e32b72f8a7caa68b232f55356d9e"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2007,
+  "table_no": "14",
+  "title": "産業・事業所規模、人材育成に関する問題点別事業所数の割合",
+  "stat_infid": "000001310502",
+  "path": "hrd/2007/hrd2007_e14.xls",
+  "bytes": 23552,
+  "sha256": "4545fc45ea6aac5fdd76c06a4c1ff88ff57f8aab4f553e5be303542951d3c68b"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2007,
+  "table_no": "25",
+  "title": "産業・事業所規模、技能継承の問題点の有無別事業所数の割合",
+  "stat_infid": "000001310513",
+  "path": "hrd/2007/hrd2007_e25.xls",
+  "bytes": 19968,
+  "sha256": "f6f48327692eb70acd302306ada66731fe8461f31bed3cd4c0d395b75d79cfd2"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2007,
+  "table_no": "26",
+  "title": "産業・事業所規模、技能継承の取組状況別事業所数の割合",
+  "stat_infid": "000001310514",
+  "path": "hrd/2007/hrd2007_e26.xls",
+  "bytes": 23040,
+  "sha256": "ad637a167bf8a60529faa1e21261707f570849ab728ca56bda802882975fe415"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2007,
+  "table_no": "27",
+  "title": "産業・事業所規模、技能継承の取組状況別事業所数の割合(技能継承の問題があるとした事業所)",
+  "stat_infid": "000001310515",
+  "path": "hrd/2007/hrd2007_e27.xls",
+  "bytes": 24064,
+  "sha256": "bdf92985c3d92460dd496c122fb789880dd0e508fd6466d4a9805d73fa9e6976"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2007,
+  "table_no": "28",
+  "title": "産業・事業所規模、技能継承の取組状況別事業所数の割合（技能継承の問題がないとした事業所）",
+  "stat_infid": "000001310516",
+  "path": "hrd/2007/hrd2007_e28.xls",
+  "bytes": 23552,
+  "sha256": "3fdead1ed39f8c0382051181d04b1605ab88655fde943dd0eea4329db46e31d5"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2008,
+  "table_no": "3",
+  "title": "産業・事業所規模・企業規模・正社員率階級・労働生産性の他社との比較・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴを実施した事業所数の割合",
+  "stat_infid": "000002952385",
+  "path": "hrd/2008/hrd2008_e03.xls",
+  "bytes": 37376,
+  "sha256": "0ffcd627c0ef3fb9e29588b1f993545161734f32ab72252f9ff131bbe7c0515f"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2008,
+  "table_no": "4",
+  "title": "産業・事業所規模・企業規模・正社員率階級・労働生産性の他社との比較・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴの実施状況別事業所数の割合(正社員 新入社員)",
+  "stat_infid": "000002952386",
+  "path": "hrd/2008/hrd2008_e04.xls",
+  "bytes": 90624,
+  "sha256": "0dab86b999486ccecb6bea3951b25d1150719888ec41ea364106e07a44b2f9e7"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2008,
+  "table_no": "7",
+  "title": "産業・事業所規模・企業規模、人材育成に関する問題点別事業所数の割合",
+  "stat_infid": "000002952389",
+  "path": "hrd/2008/hrd2008_e07.xls",
+  "bytes": 32256,
+  "sha256": "0fb0e95a378d143c1c6fb6c33a52b6d94922374558bb6d70169dd98b7c8c4cd5"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2008,
+  "table_no": "26",
+  "title": "産業・事業所規模・企業規模、技能継承の問題点の有無別事業所数の割合",
+  "stat_infid": "000002952408",
+  "path": "hrd/2008/hrd2008_e26.xls",
+  "bytes": 28160,
+  "sha256": "5aa5d3f433c8c7b83692033373042afc2e4f7932949854095b3e44395f87a438"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2008,
+  "table_no": "27",
+  "title": "産業・事業所規模・企業規模、技能継承の取組状況別事業所数の割合",
+  "stat_infid": "000002952409",
+  "path": "hrd/2008/hrd2008_e27.xls",
+  "bytes": 32768,
+  "sha256": "d896c137bbd97ec101bfa6dd37497d2337641616ff26a15ffce13c5b29ac968d"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2008,
+  "table_no": "28",
+  "title": "産業・事業所規模・企業規模、技能継承の取組状況別事業所数の割合(技能継承の問題があるとした事業所)",
+  "stat_infid": "000002952410",
+  "path": "hrd/2008/hrd2008_e28.xls",
+  "bytes": 33280,
+  "sha256": "040390219382b22fe0812e5ed5dabe52d921a0fb1d903839dd981d5ef8cd3bfd"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2008,
+  "table_no": "29",
+  "title": "産業・事業所規模・企業規模、技能継承の取組状況別事業所数の割合(技能継承の問題がないとした事業所)",
+  "stat_infid": "000002952411",
+  "path": "hrd/2008/hrd2008_e29.xls",
+  "bytes": 33792,
+  "sha256": "2f257db08cd1cdd24997f23081ef1ed37b3d318b395f949ed1ea13a411fc4a5d"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2009,
+  "table_no": "1",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無",
+  "stat_infid": "000007558445",
+  "path": "hrd/2009/hrd2009_e01.xls",
+  "bytes": 39936,
+  "sha256": "34eca0f33ed2c0708e3f22bce889bae4578a7fbe4191311daafa12ac5a0009cd"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2009,
+  "table_no": "2",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施状況",
+  "stat_infid": "000007558446",
+  "path": "hrd/2009/hrd2009_e02.xls",
+  "bytes": 89088,
+  "sha256": "98aae1a36f424b9af823303a7130a552acfe02002317af21b806c0805a913d66"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2009,
+  "table_no": "4",
+  "title": "人材育成に関する問題点",
+  "stat_infid": "000007558448",
+  "path": "hrd/2009/hrd2009_e04.xls",
+  "bytes": 40960,
+  "sha256": "4d0d99dd9081a3baf7c15c346662c18dccbebdf7b73536176a9cfc13c60c3204"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2009,
+  "table_no": "18",
+  "title": "技能継承の問題点の有無",
+  "stat_infid": "000007558462",
+  "path": "hrd/2009/hrd2009_e18.xls",
+  "bytes": 34304,
+  "sha256": "c067e03604674534b06c1b481817ab9a0dee9771bd65fa6cd784b020cb5ccd88"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2009,
+  "table_no": "19",
+  "title": "技能継承の取組状況",
+  "stat_infid": "000007558463",
+  "path": "hrd/2009/hrd2009_e19.xls",
+  "bytes": 92672,
+  "sha256": "c6d9918e2d5b80134b3e2f4cc8245575e9695b71b515b6d7932e1dd76c09c6bb"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2010,
+  "table_no": "2",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000008745588",
+  "path": "hrd/2010/hrd2010_e02.xls",
+  "bytes": 32256,
+  "sha256": "283c348ed209f49d03093137bfcd65dea11312d1a8e719c4e4ba65bcdfd39c76"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2010,
+  "table_no": "3",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施状況別事業所割合",
+  "stat_infid": "000008745589",
+  "path": "hrd/2010/hrd2010_e03.xls",
+  "bytes": 43520,
+  "sha256": "352c386fb1a4afb71024e1dceefd0bae114944d4f04efcf4508956c639a56ef2"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2010,
+  "table_no": "5",
+  "title": "人材育成に関する問題点別事業所割合",
+  "stat_infid": "000008745591",
+  "path": "hrd/2010/hrd2010_e05.xls",
+  "bytes": 33280,
+  "sha256": "09157c79b8bbb8194bafae5cb543a3b910a59c2a6822a5ed298861248e6ffeed"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2010,
+  "table_no": "22",
+  "title": "技能継承の問題点の有無別事業所割合",
+  "stat_infid": "000008745608",
+  "path": "hrd/2010/hrd2010_e22.xls",
+  "bytes": 30208,
+  "sha256": "927e3b5dfc62e7eadd65e9224cd658bbf15a34bb1d153ee622f363fa2138ac60"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2010,
+  "table_no": "23",
+  "title": "技能継承の取組状況別事業所割合",
+  "stat_infid": "000008745609",
+  "path": "hrd/2010/hrd2010_e23.xls",
+  "bytes": 66048,
+  "sha256": "62bf543d6d161b0c967dd56fcc7647969cb6d59c897a9a0382c2dda553628b01"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2011,
+  "table_no": "2",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000012921556",
+  "path": "hrd/2011/hrd2011_e02.xls",
+  "bytes": 32256,
+  "sha256": "3fab4fbdde83b5fef24cee8b7c5abb5995717dd6d89654db344db01de193051d"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2011,
+  "table_no": "3",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施状況別事業所割合",
+  "stat_infid": "000012921557",
+  "path": "hrd/2011/hrd2011_e03.xls",
+  "bytes": 43520,
+  "sha256": "6cc3ebb000a82d76e8306c10543ed07d095c85488596ba766b42e231ca16bac5"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2011,
+  "table_no": "5",
+  "title": "人材育成に関する問題点別事業所割合",
+  "stat_infid": "000012921559",
+  "path": "hrd/2011/hrd2011_e05.xls",
+  "bytes": 33792,
+  "sha256": "49fd7ad80f488aec3312d5b57251443ec02014a20f07626ea72662a61e2d6358"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2011,
+  "table_no": "26",
+  "title": "技能継承の問題点の有無別事業所割合",
+  "stat_infid": "000012921580",
+  "path": "hrd/2011/hrd2011_e26.xls",
+  "bytes": 29184,
+  "sha256": "cdd7047d82b6bd08861fe0d7bdc5e24a6e724f08f311ecdd7f35b2f416bbf235"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2011,
+  "table_no": "27",
+  "title": "技能継承の取組状況別事業所割合",
+  "stat_infid": "000012921581",
+  "path": "hrd/2011/hrd2011_e27.xls",
+  "bytes": 65536,
+  "sha256": "178eb26827b5a7cc68b942468851895c539c932173c5efc1cf9e0e8fc1ca3c41"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2012,
+  "table_no": "3",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000020576346",
+  "path": "hrd/2012/hrd2012_e03.xls",
+  "bytes": 45568,
+  "sha256": "1feaa33a2c38f95afcb2d8a52a0a21cc62c66e5ea61d5d8b2a62459a0ecae821"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2012,
+  "table_no": "4",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施状況別事業所割合",
+  "stat_infid": "000020576327",
+  "path": "hrd/2012/hrd2012_e04.xls",
+  "bytes": 55808,
+  "sha256": "aef13075aa06b528c20bb6e91c49d5dbff6d8ae3298e64c692923102fa9381a7"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2012,
+  "table_no": "7",
+  "title": "人材育成に関する問題点別事業所割合",
+  "stat_infid": "000020576347",
+  "path": "hrd/2012/hrd2012_e07.xls",
+  "bytes": 32768,
+  "sha256": "f9cfc72c28941489e7137912af0762667cc6b0d4d1b68ba9fefbff1b5de0f363"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2012,
+  "table_no": "26",
+  "title": "技能継承の問題点の有無別事業所割合",
+  "stat_infid": "000020577043",
+  "path": "hrd/2012/hrd2012_e26.xls",
+  "bytes": 29184,
+  "sha256": "21a8a4b14a9485e1b9a84fc16e386410f17cab7616eb86a847c8eebecfaad491"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2012,
+  "table_no": "27",
+  "title": "技能継承の取組状況別事業所割合",
+  "stat_infid": "000020577082",
+  "path": "hrd/2012/hrd2012_e27.xls",
+  "bytes": 64000,
+  "sha256": "0bce8c0ae7eda490997941a6636cb3deba2f1c960d8729aced1f7bf471e98248"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2013,
+  "table_no": "1",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000024967749",
+  "path": "hrd/2013/hrd2013_e01.xls",
+  "bytes": 39424,
+  "sha256": "284194dd7c5be56e28c206857c40e2404bb0689f6e23dd83b8de5b9c15a993d2"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2013,
+  "table_no": "2",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施状況別事業所割合",
+  "stat_infid": "000024967750",
+  "path": "hrd/2013/hrd2013_e02.xls",
+  "bytes": 52224,
+  "sha256": "50fb32e1869fdadb8503d16f79e3e82bc686792f2e5e7682577f2258ba5c89c9"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2013,
+  "table_no": "5",
+  "title": "人材育成に関する問題点別事業所割合",
+  "stat_infid": "000024967753",
+  "path": "hrd/2013/hrd2013_e05.xls",
+  "bytes": 40960,
+  "sha256": "38b03d49588c27926d201fa9432f8b3f5ae8175cc383dd247ea0bb4ec850595c"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2013,
+  "table_no": "14",
+  "title": "技能継承の問題の有無別事業所割合",
+  "stat_infid": "000024967762",
+  "path": "hrd/2013/hrd2013_e14.xls",
+  "bytes": 36864,
+  "sha256": "a8e2c5bc7558bb8269f4939696e1907cfcc2a300468393046559650defbaf848"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2013,
+  "table_no": "15",
+  "title": "技能継承の取組状況別事業所割合",
+  "stat_infid": "000024967763",
+  "path": "hrd/2013/hrd2013_e15.xls",
+  "bytes": 76800,
+  "sha256": "803e4569cec77ceb0f2e852476b8a1488a3c25a6fb9d808409c2c29f84385bec"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2014,
+  "table_no": "1",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000029455132",
+  "path": "hrd/2014/hrd2014_e01.xlsx",
+  "bytes": 18325,
+  "sha256": "3852d6e3bf50f14ee437c0f8c47208c184624ad5fbc512b133b258cb2021df7e"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2014,
+  "table_no": "2",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施状況別事業所割合",
+  "stat_infid": "000029455133",
+  "path": "hrd/2014/hrd2014_e02.xlsx",
+  "bytes": 25687,
+  "sha256": "95512cbc30e4cdd56587254594448344a030a2222a9c39cbc9262600cd25065a"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2014,
+  "table_no": "7",
+  "title": "人材育成に関する問題点別事業所割合",
+  "stat_infid": "000029455138",
+  "path": "hrd/2014/hrd2014_e07.xlsx",
+  "bytes": 19499,
+  "sha256": "fddec2e86e3a3c5ca4900fb1a902422696db55d248a7dd3e09a9885553361aa2"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2014,
+  "table_no": "18",
+  "title": "技能継承の取組状況別事業所割合",
+  "stat_infid": "000029455486",
+  "path": "hrd/2014/hrd2014_e18.xlsx",
+  "bytes": 20171,
+  "sha256": "60b62f86cca930229bce113b1462558c5b1bfea68798c0ebd12c8709444f276c"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2015,
+  "table_no": "1",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000031402145",
+  "path": "hrd/2015/hrd2015_e01.xls",
+  "bytes": 38400,
+  "sha256": "1deb0e0ad6225c14b5cb2a799500d92f4140a301462c27632176ce4f6fe98490"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2015,
+  "table_no": "2",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施状況別事業所割合",
+  "stat_infid": "000031402146",
+  "path": "hrd/2015/hrd2015_e02.xls",
+  "bytes": 50176,
+  "sha256": "40b76de524e08477b89931c7fc9c1e04a27b3ad7069e3579cbb441dc8914c815"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2015,
+  "table_no": "5",
+  "title": "人材育成に関する問題点別事業所割合",
+  "stat_infid": "000031402149",
+  "path": "hrd/2015/hrd2015_e05.xls",
+  "bytes": 39936,
+  "sha256": "831feb5c07209b957a49b01ac60557c71a63d756930cdb21f0ec982f27f3f6c7"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2015,
+  "table_no": "16",
+  "title": "技能継承の取組状況別事業所割合",
+  "stat_infid": "000031402160",
+  "path": "hrd/2015/hrd2015_e16.xls",
+  "bytes": 40960,
+  "sha256": "41233887d83df442b1fe5315d5c22221cf66b08ffce63b6164779b3facdab836"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2016,
+  "table_no": "1",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000031562951",
+  "path": "hrd/2016/hrd2016_e01.xls",
+  "bytes": 39424,
+  "sha256": "d1d8f43774c65f78028a312d0e40fb1b2337f0936c96b953df704f076b230bf1"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2016,
+  "table_no": "2",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施状況別事業所割合",
+  "stat_infid": "000031562952",
+  "path": "hrd/2016/hrd2016_e02.xls",
+  "bytes": 51712,
+  "sha256": "e1f504ae49107dc00dae0b88a5e78c5dd25b2c5f92b7ed7ade4505622eb95e3d"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2016,
+  "table_no": "5",
+  "title": "人材育成に関する問題点別事業所割合",
+  "stat_infid": "000031562955",
+  "path": "hrd/2016/hrd2016_e05.xls",
+  "bytes": 41472,
+  "sha256": "1163836484ae2ab58f4e73f47d37fbcd341048c61c6fc86e53ddfd5113ca31b9"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2016,
+  "table_no": "15",
+  "title": "技能継承の問題別事業所割合",
+  "stat_infid": "000031562965",
+  "path": "hrd/2016/hrd2016_e15.xls",
+  "bytes": 35328,
+  "sha256": "a63de8d4fb4b383da85e851464f1f798f76444c8517789903ee27f52f8ec5708"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2016,
+  "table_no": "16",
+  "title": "技能継承の取組状況別事業所割合",
+  "stat_infid": "000031562966",
+  "path": "hrd/2016/hrd2016_e16.xls",
+  "bytes": 41984,
+  "sha256": "bb67ff41811cb05d879c927688fd8cc9482a483b5931917477337b7b844289f7"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2017,
+  "table_no": "1",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000031685682",
+  "path": "hrd/2017/hrd2017_e01.xlsx",
+  "bytes": 18932,
+  "sha256": "d7375e3526a4361b9ab0fe26d82456c22549e364f26e4a66c912c9dfdbc19689"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2017,
+  "table_no": "2",
+  "title": "ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施状況別事業所割合",
+  "stat_infid": "000031685683",
+  "path": "hrd/2017/hrd2017_e02.xlsx",
+  "bytes": 26916,
+  "sha256": "5a39b3d28f0b5a1a14289ee4b686e6b870607c3b54293e2c49392a17a6d6556c"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2017,
+  "table_no": "5",
+  "title": "人材育成に関する問題点別事業所割合",
+  "stat_infid": "000031685686",
+  "path": "hrd/2017/hrd2017_e05.xlsx",
+  "bytes": 20242,
+  "sha256": "258519341c63daf3d6d85cd4e6c4bf31e5a35caf7ce4b928a6a806a4a58ee4ca"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2017,
+  "table_no": "19",
+  "title": "技能継承の取組状況別事業所割合",
+  "stat_infid": "000031685697",
+  "path": "hrd/2017/hrd2017_e19.xlsx",
+  "bytes": 20961,
+  "sha256": "11861cf342fef8ed6074815de545e0f9ac3b1422e5230ae4545380e23c825f04"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2018,
+  "table_no": "1",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職者階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所構成比",
+  "stat_infid": "000031817013",
+  "path": "hrd/2018/hrd2018_e01.xlsx",
+  "bytes": 27173,
+  "sha256": "e2e289b3bc791b9aa727d165d03d1ddc580a389bef7c4bf116b3a810665b61c0"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2018,
+  "table_no": "2",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職者階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴの実施状況別事業所構成比",
+  "stat_infid": "000031817014",
+  "path": "hrd/2018/hrd2018_e02.xlsx",
+  "bytes": 26839,
+  "sha256": "1e7a300e7cd6e8b0893d8f09594630e4b87ed5c2965206f6c1f74358e8af2a64"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2018,
+  "table_no": "5",
+  "title": "産業・事業所規模・企業規模、人材育成に関する問題点別事業所構成比",
+  "stat_infid": "000031817017",
+  "path": "hrd/2018/hrd2018_e05.xlsx",
+  "bytes": 20154,
+  "sha256": "aea62665e131cb6c416df17cbad9f77455e74310a653d5d90c4d55b13744dde7"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2018,
+  "table_no": "16",
+  "title": "産業・事業所規模・企業規模、正社員率階級・離職者階級別、技能継承の問題別、取組状況別事業所構成比",
+  "stat_infid": "000031817028",
+  "path": "hrd/2018/hrd2018_e16.xlsx",
+  "bytes": 35848,
+  "sha256": "ba623933d48a071357e059fde3491dc2a2588d4a02d33fae8bbca778afd71f62"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2019,
+  "table_no": "1",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000031948283",
+  "path": "hrd/2019/hrd2019_e01.xlsx",
+  "bytes": 27526,
+  "sha256": "9617fe2e6dbafcdfa6c0573488fe38c4b3472c1d663078e8a41c9d0b442e1d4e"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2019,
+  "table_no": "2",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴの実施状況別事業所割合",
+  "stat_infid": "000031948284",
+  "path": "hrd/2019/hrd2019_e02.xlsx",
+  "bytes": 27584,
+  "sha256": "45677ab7a113007e2522a5241a21ea1316ef2a4e3ab8e7e3dee3bfcadc1ca9d0"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2019,
+  "table_no": "5",
+  "title": "産業・事業所規模・企業規模、人材育成に関する問題点別事業所割合",
+  "stat_infid": "000031948287",
+  "path": "hrd/2019/hrd2019_e05.xlsx",
+  "bytes": 20032,
+  "sha256": "5d2339f14cdc816940889d4617857bb5f338bc074ab7fe55f7754fd27faae78d"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2019,
+  "table_no": "15",
+  "title": "産業・事業所規模・企業規模、正社員率階級・離職者階級別、技能継承の問題の有無別、取組状況別事業所割合",
+  "stat_infid": "000031948405",
+  "path": "hrd/2019/hrd2019_e15.xlsx",
+  "bytes": 33516,
+  "sha256": "35c183a653db739bb069027b94732f3e2c7b6cb7c16ff1bd25c7fd7688ddb0c1"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2020,
+  "table_no": "1",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000032101436",
+  "path": "hrd/2020/hrd2020_e01.xlsx",
+  "bytes": 27535,
+  "sha256": "7547e05a0c5dd2ab569396dc52ea5cb60bb7306bd74753008b54b881b34842eb"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2020,
+  "table_no": "2",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴの実施状況別事業所割合",
+  "stat_infid": "000032101437",
+  "path": "hrd/2020/hrd2020_e02.xlsx",
+  "bytes": 27462,
+  "sha256": "aabe8f071007c8574b03c8a40a5f61b586cf44054306ed23128552adb8cac75e"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2020,
+  "table_no": "5",
+  "title": "産業・事業所規模・企業規模、人材育成に関する問題点別事業所割合",
+  "stat_infid": "000032101440",
+  "path": "hrd/2020/hrd2020_e05.xlsx",
+  "bytes": 20002,
+  "sha256": "f6fafcf73db06daf8ccf90749334c71a65d4931a565229b62549438376da754a"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2020,
+  "table_no": "18",
+  "title": "産業・事業所規模・企業規模、正社員率階級・離職者階級別、技能継承の取組状況別事業所割合",
+  "stat_infid": "000032101453",
+  "path": "hrd/2020/hrd2020_e18.xlsx",
+  "bytes": 23427,
+  "sha256": "40bed1fe43d2d9e1419c4dbbecbda1c1a35acd90f7059df69450d025db3c7047"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2021,
+  "table_no": "1",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職率階級、OFF-JT及び計画的なOJT実施の有無別事業所割合",
+  "stat_infid": "000032210055",
+  "path": "hrd/2021/hrd2021_e01.xlsx",
+  "bytes": 26823,
+  "sha256": "d196d71a27309a2e27fcca93022a379d9e28caffa67e0ca8e0c3354fcd189313"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2021,
+  "table_no": "5",
+  "title": "産業・事業所規模・企業規模、人材育成に関する問題点別事業所割合",
+  "stat_infid": "000032209992",
+  "path": "hrd/2021/hrd2021_e05.xlsx",
+  "bytes": 19698,
+  "sha256": "aa11de86753d0429775c439995914d67387d95476096f3f5c5ffc9e3596eb2b5"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2021,
+  "table_no": "17",
+  "title": "産業・事業所規模・企業規模、正社員率階級・離職者階級別、技能継承の取組状況別事業所割合",
+  "stat_infid": "000032210069",
+  "path": "hrd/2021/hrd2021_e17.xlsx",
+  "bytes": 22973,
+  "sha256": "1568f0f1405025dbc95edc4ccbffcd7375e72a078f730385e1a4ae6bfebf34f9"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2022,
+  "table_no": "1",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000040068088",
+  "path": "hrd/2022/hrd2022_e01.xlsx",
+  "bytes": 28141,
+  "sha256": "7cf7021d277aff39851cedce2fcd81c26f86fce190444ecb85fdec8e6ab45e19"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2022,
+  "table_no": "2",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴの実施状況別事業所割合",
+  "stat_infid": "000040068089",
+  "path": "hrd/2022/hrd2022_e02.xlsx",
+  "bytes": 27870,
+  "sha256": "0ed59d0820798c5c7861cb570b8c91fe2ace98f8c973809b335cae237b248b50"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2022,
+  "table_no": "5",
+  "title": "産業・事業所規模・企業規模、人材育成に関する問題点別事業所割合",
+  "stat_infid": "000040068092",
+  "path": "hrd/2022/hrd2022_e05.xlsx",
+  "bytes": 20577,
+  "sha256": "538cf2b1fb64fdaf157bbfb25de74d36607fa4675b5ac8c1ba23eeb8398d8cfa"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2022,
+  "table_no": "16",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職率階級・技能継承の問題の有無別、取組状況別事業所割合",
+  "stat_infid": "000040068103",
+  "path": "hrd/2022/hrd2022_e16.xlsx",
+  "bytes": 33871,
+  "sha256": "8161532edb4421bc2c85f42f1fdf5b425e64198bbb9efd55d686f953b203b23d"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2023,
+  "table_no": "1",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000040188175",
+  "path": "hrd/2023/hrd2023_e01.xlsx",
+  "bytes": 27493,
+  "sha256": "ba6f042b62fdf3e7e53d55bc25163bcb5b24a39225b35ffc3ec4b31ab7d7f914"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2023,
+  "table_no": "2",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴの実施状況別事業所割合",
+  "stat_infid": "000040188176",
+  "path": "hrd/2023/hrd2023_e02.xlsx",
+  "bytes": 27197,
+  "sha256": "ea7cde7d83eaa5dafb950bd1330f92ac8a497d4feb472857bd09346e00564ef4"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2023,
+  "table_no": "5",
+  "title": "産業・事業所規模・企業規模、人材育成に関する問題点別事業所割合",
+  "stat_infid": "000040188179",
+  "path": "hrd/2023/hrd2023_e05.xlsx",
+  "bytes": 20102,
+  "sha256": "03cc0ac2cd123c26f83cb2923cbe7ea0201acba0025cae450c0d475f4e242b94"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2023,
+  "table_no": "17",
+  "title": "産業・事業所規模・企業規模・正社員率階級・離職率階級・技能継承の取組状況別事業所割合",
+  "stat_infid": "000040188211",
+  "path": "hrd/2023/hrd2023_e17.xlsx",
+  "bytes": 23399,
+  "sha256": "165f0b84ec6ac217c3686a9f33cd2e9b75fb687fd28728fe6637439ef94b9606"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2024,
+  "table_no": "1",
+  "title": "第１表 産業・事業所規模・企業規模・正社員率階級・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000040286848",
+  "path": "hrd/2024/hrd2024_e01.xlsx",
+  "bytes": 34947,
+  "sha256": "a268dbb7bafdf40ebd4ddc981127c3fa9e95376d432762a757b7427aa986f802"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2024,
+  "table_no": "2",
+  "title": "第２表 産業・事業所規模・企業規模・正社員率階級・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴの実施状況",
+  "stat_infid": "000040286849",
+  "path": "hrd/2024/hrd2024_e02.xlsx",
+  "bytes": 34557,
+  "sha256": "9ff91cbb69aef800229917f72405f09740562e6a11d096b8adb75bcb9c0125cb"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2024,
+  "table_no": "5",
+  "title": "第５表 産業・事業所規模・企業規模、人材育成に関する問題点別事業所割合",
+  "stat_infid": "000040286852",
+  "path": "hrd/2024/hrd2024_e05.xlsx",
+  "bytes": 27429,
+  "sha256": "8b8a872707c8abdfde868bcef555161c366ec757002f639fa23dc5bca99bfdd4"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2024,
+  "table_no": "15",
+  "title": "第15表 産業・事業所規模・企業規模・正社員率階級・離職率階級・技能継承の取組状況別事業所割合",
+  "stat_infid": "000040286862",
+  "path": "hrd/2024/hrd2024_e15.xlsx",
+  "bytes": 31006,
+  "sha256": "23c491f6d80f57de63c34f0b1c65d1e2fea35d5243ed687adecc6ccb0617b018"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2025,
+  "table_no": "1",
+  "title": "第１表 産業・事業所規模・企業規模・正社員率階級・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴ実施の有無別事業所割合",
+  "stat_infid": "000040463755",
+  "path": "hrd/2025/hrd2025_e01.xlsx",
+  "bytes": 25960,
+  "sha256": "91bad5bd965e9b05784e8d12f2da52020b1b963fa4464a333d19a87c2493ca4d"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2025,
+  "table_no": "2",
+  "title": "第２表 産業・事業所規模・企業規模・正社員率階級・離職率階級、ＯＦＦ－ＪＴ及び計画的なＯＪＴの実施状況別事業所割合",
+  "stat_infid": "000040463756",
+  "path": "hrd/2025/hrd2025_e02.xlsx",
+  "bytes": 26918,
+  "sha256": "036617cd1e0791c61bf9d9beae582fd0d310b880b5a9c8b63b6d70c05a16dc4d"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2025,
+  "table_no": "5",
+  "title": "第５表 産業・事業所規模・企業規模、人材育成に関する問題点別事業所割合",
+  "stat_infid": "000040463759",
+  "path": "hrd/2025/hrd2025_e05.xlsx",
+  "bytes": 19827,
+  "sha256": "f64156d857961e3f79ad3ee65f2d357b1a276b81df7729fa91c839aa38a0aec5"
+ },
+ {
+  "dataset": "能力開発基本調査 事業所調査",
+  "fiscal_year": 2025,
+  "table_no": "14",
+  "title": "第14表 産業・事業所規模・企業規模・正社員率階級・離職率階級・技能継承の問題別、取組状況別事業所割合",
+  "stat_infid": "000040463768",
+  "path": "hrd/2025/hrd2025_e14.xlsx",
+  "bytes": 44307,
+  "sha256": "d7b3888cd09dc997b7295fc562080cde6006706169fdd5738afc6004cae3c82b"
+ }
+]

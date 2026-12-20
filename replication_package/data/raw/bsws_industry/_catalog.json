@@ -1,0 +1,202 @@
+[
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2006,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032135300",
+  "path": "bsws_industry/2006/(1-1-1)2006sangyo.xlsx",
+  "bytes": 790463,
+  "sha256": "2a6bfa214c576d44d814064cfdd914470a61a84af19a9097a2e75a1754927ffb"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2007,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032135238",
+  "path": "bsws_industry/2007/(1-1-1)2007sangyo.xlsx",
+  "bytes": 789824,
+  "sha256": "6df4052e934ce139f6ebc10d48039c862cadce86134fb5e983f1cfd35cf70891"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2008,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032135176",
+  "path": "bsws_industry/2008/(1-1-1)2008sangyo.xlsx",
+  "bytes": 790202,
+  "sha256": "a09f849eacc7bfdc7ee20b4abdec4da7fa7cd087e8ae97d11a14c1c22111218a"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2009,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032134932",
+  "path": "bsws_industry/2009/(1-1-1)2009sangyo.xlsx",
+  "bytes": 983447,
+  "sha256": "0cce5fdf583c10f4cd9110c4e999291132fe4fed81f6c3f69ccbd279df886cad"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2010,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032111802",
+  "path": "bsws_industry/2010/(1-1-1)2010sangyo.xlsx",
+  "bytes": 982826,
+  "sha256": "ffbd780c62370173ed1e869a525f94d44f2f48907a89fcfce7f74c4ed9362633"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2011,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032111754",
+  "path": "bsws_industry/2011/(1-1-1)2011sangyo.xlsx",
+  "bytes": 982788,
+  "sha256": "e22c2db82ca92928d0036b41ff3bd36859e62bbf66e38c4b6d74c97318348c0e"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2012,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032111706",
+  "path": "bsws_industry/2012/(1-1-1)2012sangyo.xlsx",
+  "bytes": 984640,
+  "sha256": "c0d1c323799ddcbfb1a3538a0371e4a3b5f5172c05895a3835687351a9d614b1"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2013,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032111658",
+  "path": "bsws_industry/2013/(1-1-1)2013sangyo.xlsx",
+  "bytes": 984461,
+  "sha256": "1b27b2968ad1ba9caa55d0b8425232c12e93df2b4cdac388c6184ddfa81dbc12"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2014,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032111610",
+  "path": "bsws_industry/2014/(1-1-1)2014sangyo.xlsx",
+  "bytes": 985306,
+  "sha256": "1d953838f9c7df0e553d615fc678140b4b4314117bce4ebed8bdd272ba8526b0"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2015,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032110750",
+  "path": "bsws_industry/2015/(1-1-1)2015sangyo.xlsx",
+  "bytes": 986508,
+  "sha256": "83737246cb2a2bad14de9b0e38e94b8a194c620916ac512f147c578cfeb90dbd"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2016,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032110710",
+  "path": "bsws_industry/2016/(1-1-1)2016sangyo.xlsx",
+  "bytes": 985851,
+  "sha256": "cb0671137434e4f82f02ed057304ebb1456ff30f00368d41b76f5e994aadb809"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2017,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032110670",
+  "path": "bsws_industry/2017/(1-1-1)2017sangyo.xlsx",
+  "bytes": 984787,
+  "sha256": "22d8f756aeb2877ef1c331df2e1b3d09155a07bf041b53d55b781827041a365f"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2018,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032110630",
+  "path": "bsws_industry/2018/(1-1-1)2018sangyo.xlsx",
+  "bytes": 985363,
+  "sha256": "950aec220fdf56e30c40e42671913ea2e6aa6a7c2d524b5ec77d5e940586e765"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表 (令和2年方式による過去分)",
+  "year": 2019,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032110590",
+  "path": "bsws_industry/2019/(1-1-1)2019sangyo.xlsx",
+  "bytes": 986009,
+  "sha256": "972529fd6c3b10b8b3403aa69958cd9625dae0fb3528d8c55223d0ee32a5c1fa"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表",
+  "year": 2020,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032069350",
+  "path": "bsws_industry/2020/(1-1-1)aa1n11.xls",
+  "bytes": 2229760,
+  "sha256": "624c761c87dd29e2ab9244054d74bab9b50596b5100f6cb6a63fe9470c93ae0f"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表",
+  "year": 2021,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000032182871",
+  "path": "bsws_industry/2021/(1-1-1)aa1n11.xlsx",
+  "bytes": 1516641,
+  "sha256": "c78fef8823edf07725f4023a9cfb95fad402180886b0fdffcee69ac78089ebb2"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表",
+  "year": 2022,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000040029100",
+  "path": "bsws_industry/2022/(1-1-1)aa1n11.xlsx",
+  "bytes": 1458063,
+  "sha256": "281b54bf71cd94e2830bf5474dedd4a3650ff53f88303266dd7fd3831d45bd3e"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表",
+  "year": 2023,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000040163660",
+  "path": "bsws_industry/2023/(1-1-1)aa1n11.xlsx",
+  "bytes": 1458388,
+  "sha256": "291c97702f24f61355d59ca6f4b48751920b780892434397df9b0f0baefc855c"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表",
+  "year": 2024,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000040247773",
+  "path": "bsws_industry/2024/(1-1-1)aa1n11.xlsx",
+  "bytes": 1464145,
+  "sha256": "5da958771ef0c91742d741d61daf8f4cc6d31881f5ee636112888984442f37f5"
+ },
+ {
+  "dataset": "BSWS 産業大分類 第1表",
+  "year": 2025,
+  "table_no": "1",
+  "title": "（産業計・産業別）",
+  "stat_infid": "000040420843",
+  "path": "bsws_industry/2025/(1-1-1)aa1n11.xlsx",
+  "bytes": 1542010,
+  "sha256": "83b686102ce2ec947018b9604727029ac01c00a37650c63fd3ce6fc97d5ab3bc"
+ }
+]

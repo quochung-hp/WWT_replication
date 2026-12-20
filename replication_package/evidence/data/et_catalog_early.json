@@ -1,0 +1,56 @@
+[
+ {
+  "dataset": "雇用動向調査",
+  "year": 2009,
+  "table": "27",
+  "stat_infid": "000008781656",
+  "file": "et_2009_27.xls",
+  "bytes": 293888,
+  "sha256": "da7673de15ef8fae1ad5fc420730e20ddc367e8f251880778bf4cc49e80b99a6"
+ },
+ {
+  "dataset": "雇用動向調査",
+  "year": 2009,
+  "table": "3",
+  "stat_infid": "000008781632",
+  "file": "et_2009_3.xls",
+  "bytes": 82432,
+  "sha256": "e16ef46f5c4d32749df71138bef919da36b9d56112a438d580143b29dba6bbea"
+ },
+ {
+  "dataset": "雇用動向調査",
+  "year": 2010,
+  "table": "27",
+  "stat_infid": "000012667369",
+  "file": "et_2010_27.xls",
+  "bytes": 314880,
+  "sha256": "a303b5214f8eb40d88a3621b5042358efc575b26975890a5ec7b75d35b501e58"
+ },
+ {
+  "dataset": "雇用動向調査",
+  "year": 2010,
+  "table": "3",
+  "stat_infid": "000012667345",
+  "file": "et_2010_3.xls",
+  "bytes": 87040,
+  "sha256": "94ec1aa9e8ca26aa0af1e8c6428f3b58117b4b2f6facbdb3c0b04eb7f363264b"
+ },
+ {
+  "dataset": "雇用動向調査",
+  "year": 2011,
+  "table": "27",
+  "stat_infid": "000019722487",
+  "file": "et_2011_27.xls",
+  "bytes": 309248,
+  "sha256": "fcc790bd36dc24237ef4f2108eac78d68aa45934aa825a565c0acabde78f30f1"
+ },
+ {
+  "dataset": "雇用動向調査",
+  "year": 2011,
+  "table": "3",
+  "stat_infid": "000019722403",
+  "file": "et_2011_3.xls",
+  "bytes": 88576,
+  "sha256": "8d5e371fc4d693f4b65e56f59bb55d5c53db3c4d31797a645d09c0094d4db6b5"
+ }
+]

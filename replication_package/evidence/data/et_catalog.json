@@ -1,0 +1,254 @@
+[
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2012,
+  "table": "34-1",
+  "stat_infid": "000032021629",
+  "file": "et_2012_34-1.xls",
+  "bytes": 2702336,
+  "sha256": "eaa0d2d8e4b9c58f0d3b7ff1ee367ae448c5e6108eb826d8b9079ae244dc38d0"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2012,
+  "table": "3",
+  "stat_infid": "000032021572",
+  "file": "et_2012_3.xls",
+  "bytes": 433664,
+  "sha256": "66c4ccc57bfea2c699c60e81eab8ce505c43de6d500c70a59dca9f2f691a1043"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2013,
+  "table": "34-1",
+  "stat_infid": "000032016778",
+  "file": "et_2013_34-1.xls",
+  "bytes": 9231872,
+  "sha256": "cfa2d761af72a21c442ae740917f1030c6a6c9a78935db7e37dbd8f0ce616d51"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2013,
+  "table": "3",
+  "stat_infid": "000032016711",
+  "file": "et_2013_3.xls",
+  "bytes": 431616,
+  "sha256": "2d10e778814b4f5960066a011e0e9784a8e3a55c21f33a91662d945782009eb7"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2014,
+  "table": "34-1",
+  "stat_infid": "000031976267",
+  "file": "et_2014_34-1.xls",
+  "bytes": 9271296,
+  "sha256": "f9e9104003e4abb29084ea066dabd6832e65f7da0e4e41b4b248a87246d4298a"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2014,
+  "table": "3",
+  "stat_infid": "000031975517",
+  "file": "et_2014_3.xls",
+  "bytes": 431616,
+  "sha256": "d1378406729058c19e4d20a3ace06d13eec0f1350d33e0bc81b3b04f5a6f6e79"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2015,
+  "table": "34-1",
+  "stat_infid": "000031962740",
+  "file": "et_2015_34-1.xls",
+  "bytes": 9294336,
+  "sha256": "467b1b177a414f505b60dc3b9a55304de1d49ce33e871fc47bcf71f07cf42e21"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2015,
+  "table": "3",
+  "stat_infid": "000031962697",
+  "file": "et_2015_3.xls",
+  "bytes": 430080,
+  "sha256": "5e5901890b819059c4dca7783d7e7dc065b6ca5a9037232357d07db66c46c7ae"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2016,
+  "table": "34-1",
+  "stat_infid": "000031956524",
+  "file": "et_2016_34-1.xls",
+  "bytes": 9333760,
+  "sha256": "6fc99e5cc426e23915c348bf5ac7893a80890521bd5696d27d79004bf22217db"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2016,
+  "table": "3",
+  "stat_infid": "000031956481",
+  "file": "et_2016_3.xls",
+  "bytes": 428544,
+  "sha256": "759a415e4db6c3c74afb2adbe15dbfa5b9bebe32de18a505a192244fd327e935"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2017,
+  "table": "34-1",
+  "stat_infid": "000031956043",
+  "file": "et_2017_34-1.xls",
+  "bytes": 9422848,
+  "sha256": "4d8631aca72755dbc1daf47018eab2a15aa2e4390eea351ef7642563bbf6186a"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2017,
+  "table": "3",
+  "stat_infid": "000031956000",
+  "file": "et_2017_3.xls",
+  "bytes": 433664,
+  "sha256": "f45fc144af7268216c7999b5437d862f59e4f74ab32c90035a65629d0563e668"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2018,
+  "table": "34-1",
+  "stat_infid": "000031953535",
+  "file": "et_2018_34-1.xls",
+  "bytes": 9368064,
+  "sha256": "7323b02c6e4ff22ef4fe2e14b741c77c3f2a5597ca451400e5df220dfc2fa0c0"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2018,
+  "table": "3",
+  "stat_infid": "000031953492",
+  "file": "et_2018_3.xls",
+  "bytes": 437248,
+  "sha256": "0a9a967235906003be9e603c34688a67ea011d28c9a253193d6ea903e2a12ca2"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2019,
+  "table": "34-1",
+  "stat_infid": "000032034321",
+  "file": "et_2019_34-1.xls",
+  "bytes": 9375232,
+  "sha256": "1ab16abbeff3c6e3389a542c3a6b146d8806c077f0146602bd34b503c1f62d17"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2019,
+  "table": "3",
+  "stat_infid": "000032034278",
+  "file": "et_2019_3.xls",
+  "bytes": 435200,
+  "sha256": "8720004cc3e4e17de319b0e29ddd4c819b85070eccce13041d19652ad995aa5d"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2020,
+  "table": "34-1",
+  "stat_infid": "000032115917",
+  "file": "et_2020_34-1.xls",
+  "bytes": 9443840,
+  "sha256": "9075ca7e622d01e684f03a858b35bffeb25c4c732f7d10d1926378544b1f4b2d"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2020,
+  "table": "3",
+  "stat_infid": "000032115734",
+  "file": "et_2020_3.xls",
+  "bytes": 434688,
+  "sha256": "139e36848bd2171ff7872f9e330185cd0daa2e74c8616446b2536bdac9864fbf"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2021,
+  "table": "34-1",
+  "stat_infid": "000032232337",
+  "file": "et_2021_34-1.xls",
+  "bytes": 9367552,
+  "sha256": "224af45dec553b2bcba3c522abf97cf446ed82ba02bf55a5e487d60f16e38caa"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2021,
+  "table": "3",
+  "stat_infid": "000032232294",
+  "file": "et_2021_3.xls",
+  "bytes": 419840,
+  "sha256": "32f4222ec822f0830a78dd682ebeb7ad01413d6ee2a3aac72bd7a84f65b9fa77"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2022,
+  "table": "34-1",
+  "stat_infid": "000040096446",
+  "file": "et_2022_34-1.xls",
+  "bytes": 9246208,
+  "sha256": "7e02589d23b2dceabee2a9ad930da95e07efb343910fc376ceeba089b6023575"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2022,
+  "table": "3",
+  "stat_infid": "000040096403",
+  "file": "et_2022_3.xls",
+  "bytes": 418816,
+  "sha256": "60b28e886594797a5d99c2ef5229a071881404b84bb7fffba8d9c299952c4431"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2023,
+  "table": "34-1",
+  "stat_infid": "000040193450",
+  "file": "et_2023_34-1.xls",
+  "bytes": 9404416,
+  "sha256": "599ee5fd5ff86ba24fd9428ade7a252f465a657bd59a71392a424c4678e5e4b8"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2023,
+  "table": "3",
+  "stat_infid": "000040193407",
+  "file": "et_2023_3.xls",
+  "bytes": 428032,
+  "sha256": "36b691619c06969885068d76eb188f95d1702c4ece91844847319deac61c29b0"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2024,
+  "table": "34-1",
+  "stat_infid": "000040306002",
+  "file": "et_2024_34-1.xls",
+  "bytes": 9445376,
+  "sha256": "a521a4b3d9600bbb0d2ea463216496015bb1c0797866eabb5b44e633a324ac6c"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2024,
+  "table": "3",
+  "stat_infid": "000040305959",
+  "file": "et_2024_3.xls",
+  "bytes": 418304,
+  "sha256": "e03ca674c0674aa7ac7732a115748d6f194ecb44b12c34d5d04418140d75fc62"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2025,
+  "table": "34-1",
+  "stat_infid": "000040490233",
+  "file": "et_2025_34-1.xls",
+  "bytes": 9126400,
+  "sha256": "bf526678cd989568d9351abf0f6dd03b1012cc4769c791f5cdf4433dfaa04947"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2025,
+  "table": "3",
+  "stat_infid": "000040489829",
+  "file": "et_2025_3.xls",
+  "bytes": 421376,
+  "sha256": "a6adc5b04d014b9e88504995197d696b1b3cba638cc5bc59dd598834813b8692"
+ }
+]

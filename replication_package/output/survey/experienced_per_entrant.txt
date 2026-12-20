@@ -1,0 +1,11 @@
+Experienced workers per entrant: workers aged 40-59 per worker under 30 (BSWS, all industries)
+year   recomputed  industry_regressions_output.txt  rounded
+2006   1.9134      1.913            1.91
+2010   1.9921      1.992            1.99
+2025   2.7080      2.708            2.71
+rise since 2006: +41.5%; since 2010: +35.9%
+
+Year labels in the source catalogs:
+  BSWS (wage census): key 'year', values [2006, 2007] ... 2025  (calendar survey year; the survey refers to June)
+  HRD (training survey): keys ['fiscal_year']
+  survey/build_panel.py pairs BSWS year t with HRD fiscal year t ('year' column of data/panel_ind.csv and data/panel_size.csv).

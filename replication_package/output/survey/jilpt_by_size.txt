@@ -1,0 +1,19 @@
+The JILPT table of WhoWillTeach.tex against data/inputs/jilpt_by_size.csv
+Employees                 firms_answering    keep_older_workers_on_pct    document_or_visualize_pct    firms_using_digital_tools    shorter_training_time_pct
+Up to 49                1,762 / 1,762 yes              50.5 / 50.5 yes              25.9 / 25.9 yes                317 / 317 yes              49.5 / 49.5 yes
+50-99                   1,363 / 1,363 yes              55.8 / 55.8 yes              30.7 / 30.7 yes                303 / 303 yes              53.5 / 53.5 yes
+100-299                     892 / 892 yes              59.1 / 59.1 yes              39.0 / 39.0 yes                233 / 233 yes              59.7 / 59.7 yes
+300 or more                 245 / 245 yes              64.5 / 64.5 yes              44.1 / 44.1 yes                  90 / 90 yes              71.1 / 71.1 yes
+(typed / CSV, match)
+
+'All' row: typed / firm-weighted mean of the four size rows (unrounded), match at the typed precision
+  firms_answering                 4,262 / 4,262.000  yes
+  keep_older_workers_on_pct        54.8 / 54.800  yes
+  document_or_visualize_pct        31.2 / 31.223  yes
+  firms_using_digital_tools         943 / 943.000  yes
+  shorter_training_time_pct        55.4 / 55.367  yes
+
+Same survey, Q24 by industry (11 industries, 4,254 firms; Table 2: 4,262):
+  keep older workers on: 54.81 (Table 2, All: 54.8); document or visualize: 31.18 (Table 2, All: 31.2)
+
+all checks pass

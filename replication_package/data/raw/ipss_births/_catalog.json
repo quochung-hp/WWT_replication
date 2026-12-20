@@ -1,0 +1,14 @@
+[
+  {
+    "dataset": "国立社会保障・人口問題研究所 人口統計資料集2026 表4-1 性別出生数および出生性比：1873～2024年",
+    "table": "4-1",
+    "path": "ipss_births/T04-01.xlsx",
+    "bytes": 26441,
+    "sha256": "3c622b00fb1a703c20b580c053a33a6aefdc923fb49a91203ddb0a56c9ad010f",
+    "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2026/T04-01.xlsx",
+    "chapter_page": "https://www.ipss.go.jp/syoushika/tohkei/Popular/Popular2026.asp?chap=4",
+    "downloaded": "2026-09-19",
+    "why": "JAPANESE-NATIONAL births, in persons, 1873-2024. Supplies the realized entrant cohorts of the calibration: 1973 = 2,091,983 (the expert cohort), 1990 = 1,221,585, 2005 = 1,062,530, 2020 = 840,835. Republishes the MHLW Vital Statistics counts. Used by model/mentoring_model.py:japan_entrants().",
+    "note": "Units are PERSONS, not thousands. The sheet is laid out in two side-by-side year blocks (columns 0-4 and 5-9), so a naive single-column parse finds only half the series."
+  }
+]

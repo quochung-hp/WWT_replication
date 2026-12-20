@@ -1,0 +1,20 @@
+[
+ {
+  "dataset": "人口推計 年齢(5歳階級)、男女別人口",
+  "reference": "1 October final estimate",
+  "year": 2018,
+  "stat_infid": "000031803536",
+  "released": "2019-03-20",
+  "path": "sources/sb/popest_2018oct_final.xls",
+  "sha256": "d30c0e99b2b8c5804879482eaa36f47dd91b700e4557029d7940289527121635"
+ },
+ {
+  "dataset": "人口推計 年齢(5歳階級)、男女別人口",
+  "reference": "1 October final estimate",
+  "year": 2025,
+  "stat_infid": "000040426088",
+  "released": "2026-03-19",
+  "path": "sources/sb/popest_2025oct_final.xlsx",
+  "sha256": "9842499f4e5a61b27c2684811e25f9c8e42cf4f5b22368ff1bfad28b7e0597cd"
+ }
+]

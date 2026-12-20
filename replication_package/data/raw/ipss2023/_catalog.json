@@ -1,0 +1,23 @@
+[
+  {
+    "dataset": "国立社会保障・人口問題研究所 日本の将来推計人口（令和5年推計） 表1-9A 男女年齢5歳階級別人口,年齢構造係数及び性比(総人口)：出生中位(死亡中位)推計",
+    "table": "1-9A",
+    "path": "ipss2023/1-9a.xlsx",
+    "bytes": 46862,
+    "sha256": "907f4c7fb57970787f74ea9ddc9894e9d56adc23f3f3c4c2084252a37466d125",
+    "url": "https://www.ipss.go.jp/pp-zenkoku/j/zenkoku2023/db_zenkoku2023/s_tables/1-9a.xlsx",
+    "downloaded": "2026-09-17",
+    "why": "Population by five-year age group, 2020-2070, THOUSANDS: the projected residents by age behind data/inputs/demographic_paths.csv."
+  },
+  {
+    "dataset": "国立社会保障・人口問題研究所 日本の将来推計人口（令和5年推計） 表1-8(J) 出生,死亡及び自然増加の実数ならびに率(日本人人口)：出生中位(死亡中位)推計",
+    "table": "1-8(J)",
+    "path": "ipss2023/1-8(J).xlsx",
+    "bytes": 14953,
+    "sha256": "37a0f9b459e1fc468ecf09c5bf8b5fbadcb832ef02c37c8926e14aff13792a95",
+    "url": "https://www.ipss.go.jp/pp-zenkoku/j/zenkoku2023/db_zenkoku2023/s_tables/1-8(J).xlsx",
+    "downloaded": "2026-09-19",
+    "why": "PROJECTED JAPANESE-NATIONAL births, THOUSANDS, 2021-2070, medium fertility / medium mortality. Supplies the projected entrant cohorts of the calibration: 2035 = 716.323, 2050 = 570.193, 2065 = 474.523. Used by model/mentoring_model.py:japan_entrants().",
+    "note": "Covers 2021 onward only, so the realized cohorts (1973-2020) must come from ipss_births/T04-01.xlsx. Units here are THOUSANDS; units there are PERSONS."
+  }
+]

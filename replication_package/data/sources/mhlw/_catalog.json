@@ -1,0 +1,38 @@
+[
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2025,
+  "table": "第1表",
+  "stat_infid": "000040489821",
+  "path": "sources/mhlw/kd-r7-a00100.xls",
+  "bytes": 164864,
+  "sha256": "cfefa6184cd75349e99d0f65b06408e4e2685c035e04cc933377bfdd94fd50cb"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2025,
+  "table": "第3表",
+  "stat_infid": "000040489829",
+  "path": "sources/mhlw/kd-r7-a00300.xls",
+  "bytes": 421376,
+  "sha256": "a6adc5b04d014b9e88504995197d696b1b3cba638cc5bc59dd598834813b8692"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2025,
+  "table": "第7表",
+  "stat_infid": "000040489926",
+  "path": "sources/mhlw/kd-r7-a00700.xls",
+  "bytes": 1515520,
+  "sha256": "496b770a5adba3ba8913d103706264d94752aa3814d79856f2cbbde9b03ba55c"
+ },
+ {
+  "dataset": "雇用動向調査 年計 結果表",
+  "year": 2025,
+  "table": "第15表",
+  "stat_infid": "000040489956",
+  "path": "sources/mhlw/kd-r7-a01500.xls",
+  "bytes": 853504,
+  "sha256": "a0036b1f6345855bdb261b38212dfc7e76e0907338dd02724bfd4b1d15732ffc"
+ }
+]

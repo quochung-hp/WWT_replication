@@ -1,0 +1,57 @@
+continuation,item,hours,benchmark,records_held_unused,change
+stationary,"cutoff, months",12.0,95.63221825932382,95.63221825979389,4.700666522694519e-10
+stationary,"cutoff, months",12.5,120.4092405582186,171.219850192547,50.8106096343284
+stationary,"cutoff, months",13.0,119.8244983155376,170.41219072934297,50.58769241380537
+stationary,"cutoff, months",13.5,112.91175407615667,171.24731365352997,58.3355595773733
+stationary,"cutoff by bisection, months",12.0,,95.63203811645508,
+stationary,"cutoff by bisection, months",12.5,,171.2193489074707,
+stationary,"cutoff by bisection, months",13.0,,170.41288375854492,
+stationary,"cutoff by bisection, months",13.5,,171.25539779663086,
+stationary,"value of recording, % (G)",12.0,0.8100550325738011,0.8100550325697691,-4.031996958531181e-12
+stationary,"value of recording, % (G)",12.5,0.5224402462579405,0.5232911969988947,0.0008509507409542039
+stationary,"value of recording, % (G)",13.0,0.2689657888574293,0.2720748521051908,0.003109063247761501
+stationary,"value of recording, % (G)",13.5,0.02960261797062167,0.03334536635993945,0.0037427483893177765
+stationary,"value of added hours, no records, % (D)",12.0,1.0223541076949239,1.022354107710784,1.5860202040585136e-11
+stationary,"value of added hours, no records, % (D)",12.5,0.6216083851232166,0.6216083851372153,1.3998691095196136e-11
+stationary,"value of added hours, no records, % (D)",13.0,0.3042646279107458,0.304265572731383,9.448206371720502e-07
+stationary,"value of added hours, no records, % (D)",13.5,0.04193924132987011,0.04193924134310033,1.3230215534232315e-11
+stationary,"value of added hours, records, % (R)",12.0,0.21059315466886872,0.21059315467997303,1.1104311914422738e-11
+stationary,"value of added hours, records, % (R)",12.5,0.09865273725722486,0.09780538117518305,-0.0008473560820418113
+stationary,"value of added hours, records, % (R)",13.0,0.035204151923814195,0.032103375401832064,-0.0031007765219821307
+stationary,"value of added hours, records, % (R)",13.5,0.012332972471965086,0.008591010266133419,-0.0037419622058316674
+stationary,"share removed, %",12.0,79.31780530529136,79.31780530452119,-7.701714821450878e-10
+stationary,"share removed, %",12.5,84.0880112025248,84.22461696395122,0.13660576142642356
+stationary,"share removed, %",13.0,88.41420466415683,89.43454881261239,1.020344148455564
+stationary,"share removed, %",13.5,70.58888651852486,79.51216501824328,8.923278499718421
+stationary,solver status (V00|Va0|V01|Va1),12.0,,optimal|optimal|optimal|optimal,
+stationary,solver status (V00|Va0|V01|Va1),12.5,,optimal|optimal|optimal|optimal,
+stationary,solver status (V00|Va0|V01|Va1),13.0,,optimal_inaccurate|optimal|optimal|optimal,
+stationary,solver status (V00|Va0|V01|Va1),13.5,,optimal|optimal|optimal|optimal,
+contracting,"cutoff, months",12.0,91.81142349269179,91.81142350023744,7.54565121496853e-09
+contracting,"cutoff, months",12.5,116.18851067635502,166.67946814348673,50.49095746713171
+contracting,"cutoff, months",13.0,115.389433548818,165.5680686266333,50.1786350778153
+contracting,"cutoff, months",13.5,111.29540432903497,161.0066485792092,49.711244250174246
+contracting,"cutoff by bisection, months",12.0,,91.81188583374023,
+contracting,"cutoff by bisection, months",12.5,,166.67924880981445,
+contracting,"cutoff by bisection, months",13.0,,165.56791305541992,
+contracting,"cutoff by bisection, months",13.5,,161.0185432434082,
+contracting,"value of recording, % (G)",12.0,0.700100622917418,0.7001006229120541,-5.363931521173981e-12
+contracting,"value of recording, % (G)",12.5,0.44775669688999703,0.4486491860774959,0.0008924891874988461
+contracting,"value of recording, % (G)",13.0,0.23038498669346197,0.23362586735626686,0.003240880662804896
+contracting,"value of recording, % (G)",13.5,0.025147900867289647,0.029051597382207413,0.0039036965149177663
+contracting,"value of added hours, no records, % (D)",12.0,0.9236804529960096,0.923680452982993,-1.3016698829915185e-11
+contracting,"value of added hours, no records, % (D)",12.5,0.5521070062405747,0.5521070062683708,2.7796098756027732e-11
+contracting,"value of added hours, no records, % (D)",13.0,0.2674568601598236,0.2674568601488505,-1.097311130848766e-11
+contracting,"value of added hours, no records, % (D)",13.5,0.03810599743780028,0.03810599743027269,-7.527589662714718e-12
+contracting,"value of added hours, records, % (R)",12.0,0.22202542865220248,0.22202542862703126,-2.517122621448209e-11
+contracting,"value of added hours, records, % (R)",12.5,0.10388515658758592,0.10299573064868749,-0.0008894259388984305
+contracting,"value of added hours, records, % (R)",13.0,0.036986661733401496,0.03375213903018436,-0.003234522703217134
+contracting,"value of added hours, records, % (R)",13.5,0.012954838683313213,0.0090517703294342,-0.0039030683538790138
+contracting,"share removed, %",12.0,75.87888623081014,75.87888623320337,2.3932358317324542e-09
+contracting,"share removed, %",12.5,81.14177163916669,81.30314567755681,0.16137403839012165
+contracting,"share removed, %",13.0,86.15505549033361,87.36560626685521,1.2105507765216004
+contracting,"share removed, %",13.5,65.99887561961553,76.24236147047972,10.24348585086419
+contracting,solver status (V00|Va0|V01|Va1),12.0,,optimal|optimal|optimal|optimal,
+contracting,solver status (V00|Va0|V01|Va1),12.5,,optimal_inaccurate|optimal|optimal|optimal,
+contracting,solver status (V00|Va0|V01|Va1),13.0,,optimal|optimal|optimal|optimal,
+contracting,solver status (V00|Va0|V01|Va1),13.5,,optimal|optimal|optimal|optimal,

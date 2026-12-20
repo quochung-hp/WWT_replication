@@ -1,0 +1,28 @@
+{
+ "contracting": {
+  "welfare_within_from_2199": 0.0009320869664354303,
+  "cutoff_within_from_2299_months": 0.13494928641645254,
+  "change_2299_to_2499_cutoff_months": 0.13494928641645254,
+  "change_2299_to_2499_welfare": 1.1359337685923343e-05,
+  "cutoff_within_one_month_from": 2299,
+  "welfare_within_0p006_from": 2199
+ },
+ "stationary": {
+  "welfare_within_from_2199": 0.006035739072474344,
+  "cutoff_within_from_2299_months": 0.15045011410800946,
+  "change_2299_to_2499_cutoff_months": 0.15045011410800946,
+  "change_2299_to_2499_welfare": 0.00028541492271605406,
+  "cutoff_within_one_month_from": 2299,
+  "welfare_within_0p006_from": 2299
+ },
+ "both": {
+  "welfare_within_from_2199": 0.006035739072474344,
+  "cutoff_within_from_2299_months": 0.15045011410800946,
+  "change_2299_to_2499_cutoff_months": 0.15045011410800946,
+  "change_2299_to_2499_welfare": 0.00028541492271605406,
+  "cutoff_within_one_month_from": 2299,
+  "welfare_within_0p006_from": 2299
+ },
+ "max_width": 4.405909678206754e-07,
+ "refined_cells": 6
+}

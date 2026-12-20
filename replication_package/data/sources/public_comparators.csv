@@ -1,0 +1,11 @@
+source,location,universe,published_value,unit,converted_value,converted_unit
+monthly_labour,table 2 p. 8,"manufacturing, all regular employees",155.8,hours per month,1869.6000000000001,hours per year
+monthly_labour,table 2 p. 8,"manufacturing, general regular employees",162.6,hours per month,1951.1999999999998,hours per year
+cao_sna,"IV(3), AF13",2024 manufacturing nominal GDP,119345.1,billion yen,119.3451,trillion yen
+cao_sna,"IV(3), AF13",2024 manufacturing share of GDP,18.8,percent,,
+jilpt194,figure 3-2-3,"elapsed 3 to under 5 years, 5867 respondent firms",47.7,percent,,
+hrd,figure 4 p. 2,FY2024 OFF-JT spend by spending firms,2.0,ten thousand yen per worker-year,20000.0,yen per worker-year
+hrd,figure 32 p. 22,establishments with planned OJT for regular employees,60.6,percent,,
+hrd,figure 33 p. 22,establishments with planned OJT for other employees,25.1,percent,,
+hrd,figure 36 p. 24,training-problem establishments citing too few instructors,59.5,percent,,
+hrd,figure 36 p. 24,training-problem establishments citing too little time,45.5,percent,,

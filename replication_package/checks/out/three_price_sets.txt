@@ -1,0 +1,10 @@
+Three sets of supporting prices (CLARABEL duals, multiplier LP, HiGHS vertex), date by date
+
+stationary    12 h  c*   95.632 months | before 2156: mentor price, largest relative range over the three sets 8.34e-08 (2155), vertex vs LP 1.0e-15; years > 1e-6: 0; position price differs (> 1e-9 goods) in 0 years
+stationary  12.5 h  c*  120.409 months | before 2156: mentor price, largest relative range over the three sets 1.27e-07 (2155), vertex vs LP 6.2e-16; years > 1e-6: 0; position price differs (> 1e-9 goods) in 6 years (2025-2030, largest 3.13e-01)
+stationary    13 h  c*  119.824 months | before 2156: mentor price, largest relative range over the three sets 1.24e-07 (2155), vertex vs LP 9.9e-16; years > 1e-6: 0; position price differs (> 1e-9 goods) in 9 years (2025-2033, largest 3.11e-01)
+stationary  13.5 h  c*  112.912 months | before 2156: mentor price, largest relative range over the three sets 1.00e-06 (2155), vertex vs LP 1.0e-06; years > 1e-6: 0; position price differs (> 1e-9 goods) in 24 years (2025-2069, largest 3.55e-01)
+contracting   12 h  c*   91.811 months | before 2156: mentor price, largest relative range over the three sets 8.74e-11 (2154), vertex vs LP 1.1e-15; years > 1e-6: 0; position price differs (> 1e-9 goods) in 0 years
+contracting 12.5 h  c*  116.189 months | before 2156: mentor price, largest relative range over the three sets 4.83e-09 (2155), vertex vs LP 8.9e-16; years > 1e-6: 0; position price differs (> 1e-9 goods) in 6 years (2025-2030, largest 3.11e-01)
+contracting   13 h  c*  115.389 months | before 2156: mentor price, largest relative range over the three sets 1.69e-09 (2033), vertex vs LP 1.1e-15; years > 1e-6: 0; position price differs (> 1e-9 goods) in 9 years (2025-2033, largest 3.09e-01)
+contracting 13.5 h  c*  111.295 months | before 2156: mentor price, largest relative range over the three sets 9.54e-09 (2069), vertex vs LP 8.9e-16; years > 1e-6: 0; position price differs (> 1e-9 goods) in 24 years (2025-2069, largest 3.08e-01)

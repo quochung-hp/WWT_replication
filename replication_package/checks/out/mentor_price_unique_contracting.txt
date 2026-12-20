@@ -1,0 +1,18 @@
+Mentor-time price (contracting continuation): the price of mentor time over the supporting multipliers, and the convexity of C(chi)
+
+12 h: base solve optimal; reference cutoff 91.81 months; mentor row binding in 273 of 275 years (2025-2297)
+   price unique at every date (largest relative range 0.0e+00)
+   C(chi) on Figure 3's grid, months: 0.0625: 116.97, 0.125: 113.38, 0.25: 106.19, 0.5: 91.81, 1: 63.12, 1.5: 34.91, 1.75: 20.80, 2: 6.70, 3: 0.00, 4: 0.00
+   smallest change of slope -8.88e-16 goods per lesson: convex = True
+12.5 h: base solve optimal; reference cutoff 116.19 months; mentor row binding in 267 of 275 years (2031-2297)
+   price unique at every date (largest relative range 0.0e+00)
+   C(chi) on Figure 3's grid, months: 0.0625: 116.44, 0.125: 116.40, 0.25: 116.33, 0.5: 116.19, 1: 115.90, 1.5: 115.62, 1.75: 115.47, 2: 115.33, 3: 114.76, 4: 114.19
+   smallest change of slope -4.44e-16 goods per lesson: convex = True
+13 h: base solve optimal; reference cutoff 115.39 months; mentor row binding in 264 of 275 years (2034-2297)
+   price unique at every date (largest relative range 0.0e+00)
+   C(chi) on Figure 3's grid, months: 0.0625: 115.64, 0.125: 115.60, 0.25: 115.53, 0.5: 115.39, 1: 115.11, 1.5: 114.82, 1.75: 114.68, 2: 114.54, 3: 113.98, 4: 113.41
+   smallest change of slope -8.88e-16 goods per lesson: convex = True
+13.5 h: base solve optimal; reference cutoff 111.30 months; mentor row binding in 250 of 275 years (2038-2297)
+   price unique at every date (largest relative range 0.0e+00)
+   C(chi) on Figure 3's grid, months: 0.0625: 111.53, 0.125: 111.50, 0.25: 111.43, 0.5: 111.30, 1: 111.02, 1.5: 110.75, 1.75: 110.62, 2: 110.48, 3: 109.94, 4: 109.40
+   smallest change of slope -1.33e-15 goods per lesson: convex = True

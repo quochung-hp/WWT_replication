@@ -1,0 +1,152 @@
+[
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2006,
+  "table_no": "34",
+  "what": "定年制の有無",
+  "stat_infid": "000001211514",
+  "path": "shuro_retention/2006/shuro2006_t34.xlsx",
+  "bytes": 16882,
+  "sha256": "5453f5d647f96c7d4fc25b804281fe14df2d3e032dd6204581991122ad3d8cff"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2006,
+  "table_no": "35",
+  "what": "定年年齢階級",
+  "stat_infid": "000001211515",
+  "path": "shuro_retention/2006/shuro2006_t35.xlsx",
+  "bytes": 19997,
+  "sha256": "4bef0954acc6f7dbe6aa02bd050bef44e12d10e4f305b9884ad5b4e263048255"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2006,
+  "table_no": "36",
+  "what": "勤務延長・再雇用制度の有無",
+  "stat_infid": "000001211516",
+  "path": "shuro_retention/2006/shuro2006_t36.xlsx",
+  "bytes": 15535,
+  "sha256": "94951dd24d6f5c2ada8249ea9bd7000d1bbf0c8de7c4cac14f51c8bdb48231e0"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2006,
+  "table_no": "38",
+  "what": "適用対象者の範囲",
+  "stat_infid": "000001211518",
+  "path": "shuro_retention/2006/shuro2006_t38.xls",
+  "bytes": 49152,
+  "sha256": "18e31128f5f4697f2c84d0cba56e15bc20b2bb2240721c9fd94967859bb52ea4"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2007,
+  "table_no": "41",
+  "what": "適用対象者の範囲",
+  "stat_infid": "000001211169",
+  "path": "shuro_retention/2007/shuro2007_t41.xls",
+  "bytes": 46080,
+  "sha256": "d3be1456f335d17865de1da180262c2d4f34026c5c5dc91e4a5ef60e0ff2f389"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2008,
+  "table_no": "24",
+  "what": "適用対象者の範囲",
+  "stat_infid": "000002042611",
+  "path": "shuro_retention/2008/shuro2008_t24.xls",
+  "bytes": 46592,
+  "sha256": "5a73628390e5e161a020faf48fbe4d572a26a32eb1ae3b93ccde2fbdfb56d6a9"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2009,
+  "table_no": "24",
+  "what": "適用対象者の範囲",
+  "stat_infid": "000008315403",
+  "path": "shuro_retention/2009/shuro2009_t24.xls",
+  "bytes": 33280,
+  "sha256": "3ca5d5e7709cd53f49c65c07f21874fe088e3bf6cbf0443f886fe26252217e6d"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2010,
+  "table_no": "24",
+  "what": "適用対象者の範囲",
+  "stat_infid": "000008549761",
+  "path": "shuro_retention/2010/shuro2010_t24.xls",
+  "bytes": 33280,
+  "sha256": "c073a7b73551e7c63262fdbf6d9e5df6a2d52701411efecde2c800309b74a2bf"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2011,
+  "table_no": "25",
+  "what": "適用対象者の範囲",
+  "stat_infid": "000012674026",
+  "path": "shuro_retention/2011/shuro2011_t25.xls",
+  "bytes": 39424,
+  "sha256": "1946fe212da17f66c3f49ac11a2a417dfa828eb87c9dc882f005a720ddeba573"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2012,
+  "table_no": "25",
+  "what": "勤務延長・再雇用制度の有無",
+  "stat_infid": "000018609723",
+  "path": "shuro_retention/2012/shuro2012_t25.xls",
+  "bytes": 28672,
+  "sha256": "9b8d39f6016e03d3349ec4961263571cbb05a794a2bd1fa031e21fdc3df1c8b5"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2012,
+  "table_no": "29",
+  "what": "適用対象者の範囲",
+  "stat_infid": "000018609727",
+  "path": "shuro_retention/2012/shuro2012_t29.xls",
+  "bytes": 39424,
+  "sha256": "da36b7b19a712250a1c1314455c86b109054ce461660181766d5ae2f9eeea819"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2013,
+  "table_no": "24",
+  "what": "定年年齢階級",
+  "stat_infid": "000023628283",
+  "path": "shuro_retention/2013/shuro2013_t24.xls",
+  "bytes": 36864,
+  "sha256": "07e336a9694d29b2739db4cf10b62a57e8003b0305def978dbe7344968f0e768"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2013,
+  "table_no": "25",
+  "what": "勤務延長・再雇用制度の有無",
+  "stat_infid": "000023628284",
+  "path": "shuro_retention/2013/shuro2013_t25.xls",
+  "bytes": 34816,
+  "sha256": "13c356c16f48e77442d5537c49c127c02ada4cdfc8c4029200419dd035e69215"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2013,
+  "table_no": "29",
+  "what": "適用対象者の範囲",
+  "stat_infid": "000023628288",
+  "path": "shuro_retention/2013/shuro2013_t29.xls",
+  "bytes": 39424,
+  "sha256": "0f568362c5a24b590687960d432640279904b19415d7067c112d3bd12af9ecae"
+ },
+ {
+  "dataset": "就労条件総合調査",
+  "survey_year": 2014,
+  "table_no": "22",
+  "what": "勤務延長・再雇用制度の有無",
+  "stat_infid": "000028691911",
+  "path": "shuro_retention/2014/shuro2014_t22.xls",
+  "bytes": 34816,
+  "sha256": "21233f099dd698ef00a7ead000276694d124f68afe49934dd7f2fb7411a7cbef"
+ }
+]
